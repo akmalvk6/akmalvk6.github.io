@@ -1,0 +1,82 @@
+/* style.css */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #483d9c, #22b23c);
+  color: #fff;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  background: #000;
+  color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.date {
+  background: #fff;
+  color: #000;
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin: 25px 0 15px;
+}
+
+.match {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  color: #000;
+  margin: 12px 0;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.team {
+  width: 45%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.team img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.vs {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #b04343;
+}
+
+.stage {
+  margin-top: 25px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  background: #000;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
